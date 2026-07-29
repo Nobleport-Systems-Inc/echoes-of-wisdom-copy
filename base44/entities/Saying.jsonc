@@ -1,0 +1,64 @@
+{
+  "name": "Saying",
+  "type": "object",
+  "properties": {
+    "phrase": {
+      "type": "string",
+      "description": "The actual saying or idiom"
+    },
+    "meaning": {
+      "type": "string",
+      "description": "The meaning and explanation of the saying"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "wisdom",
+        "warning",
+        "advice",
+        "observation",
+        "humor",
+        "love",
+        "work",
+        "family",
+        "friendship",
+        "life",
+        "other"
+      ],
+      "default": "wisdom",
+      "description": "Category or theme of the saying"
+    },
+    "origin": {
+      "type": "string",
+      "description": "Origin or source of the saying if known"
+    },
+    "example_usage": {
+      "type": "string",
+      "description": "Example of how the saying might be used"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false,
+      "description": "Mark as favorite saying"
+    }
+  },
+  "required": [
+    "phrase",
+    "meaning"
+  ],
+  "rls": {
+    "read": {},
+    "write": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}
