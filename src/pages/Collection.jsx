@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from "react";
 import { Saying } from "@/entities/Saying";
 import { Button } from "@/components/ui/button";
@@ -89,7 +88,7 @@ export default function Collection() {
                 Bygone Sayings Collection
               </h1>
               <p className="text-blue-200 text-lg">
-                Preserve the wisdom of ages past • Powered by Nobleport
+                Preserve the wisdom of ages past • Internal Nobleport preview
               </p>
             </div>
           </motion.div>

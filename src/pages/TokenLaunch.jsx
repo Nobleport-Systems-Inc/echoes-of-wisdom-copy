@@ -24,8 +24,8 @@ export default function TokenLaunch() {
       items: [
         { id: "whitepaper", text: "Complete NBPT whitepaper and tokenomics" },
         { id: "smart-contract", text: "Deploy and verify smart contract" },
-        { id: "audit", text: "Complete security audit" },
-        { id: "legal", text: "Legal compliance review" },
+        { id: "audit", text: "Plan independent security review (not completed)" },
+        { id: "legal", text: "Plan legal review (not completed)" },
         { id: "website", text: "Launch official website" }
       ]
     },
@@ -152,12 +152,13 @@ export default function TokenLaunch() {
               <CardTitle className="text-sage-700">IPFS Status</CardTitle>
             </CardHeader>
             <CardContent className="text-center">
-              <div className="text-2xl font-bold text-emerald-600 mb-2 flex items-center justify-center gap-2">
-                <CheckCircle className="w-6 h-6" />
-                Pinned
+              <div className="text-2xl font-bold text-amber-600 mb-2 flex items-center justify-center gap-2">
+                <Circle className="w-6 h-6" />
+                TARGET
               </div>
-              <p className="text-sm text-sage-600">via stephanie.iq.eth</p>
+              <p className="text-sm text-sage-600">Planned via stephanie.iq.eth</p>
               <p className="text-sm text-sage-600">& launch.nobleport.eth</p>
+              <p className="text-xs text-sage-500 mt-1">Pinning not verified</p>
             </CardContent>
           </Card>
 
@@ -167,10 +168,10 @@ export default function TokenLaunch() {
             </CardHeader>
             <CardContent className="text-center">
               <div className="text-2xl font-bold text-amber-600 mb-2">
-                Preparing
+                TARGET: Preparing
               </div>
               <div className="text-sm text-sage-600">
-                Ready for DEX deployment
+                Planned DEX deployment — not a launch status
               </div>
             </CardContent>
           </Card>
@@ -195,27 +196,27 @@ export default function TokenLaunch() {
                 <div>
                   <h3 className="font-semibold text-sage-700 mb-2">AI Integration</h3>
                   <p className="text-sage-600 text-sm mb-4">
-                    Stephanie.ai provides AI-driven automation, compliance tools, 
-                    and community features for seamless token management.
+                    Stephanie.ai is planned to provide AI-driven automation and community
+                    tooling. No compliance certification is claimed.
                   </p>
                   
                   <h3 className="font-semibold text-sage-700 mb-2">DEX Platform</h3>
                   <p className="text-sage-600 text-sm">
-                    Launching on Uniswap V3 with optimized liquidity pools and 
-                    automated market-making strategies.
+                    Planned Uniswap V3 deployment. Liquidity depth and market-making
+                    performance are not verified. No outcome is promised.
                   </p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-sage-700 mb-2">Decentralization</h3>
                   <p className="text-sage-600 text-sm mb-4">
-                    All documentation and assets pinned to IPFS via ENS domains 
-                    for permanent, censorship-resistant access.
+                    Documentation and assets are intended to be pinned to IPFS via ENS
+                    domains. Pinning and persistence are not verified.
                   </p>
                   
                   <h3 className="font-semibold text-sage-700 mb-2">Community Focus</h3>
                   <p className="text-sage-600 text-sm">
-                    Built-in community governance and engagement tools to foster 
-                    long-term project sustainability.
+                    Community governance and engagement tooling is planned.
+                    No outcome or sustainability is promised.
                   </p>
                 </div>
               </div>

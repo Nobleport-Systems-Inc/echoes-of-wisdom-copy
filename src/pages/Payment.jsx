@@ -30,9 +30,9 @@ export default function Payment() {
         "Credit & Debit Cards",
         "ACH Bank Transfers",
         "Multi-chain USDC Support",
-        "Instant Processing"
+        "Processing times vary"
       ],
-      status: "Live",
+      status: "TARGET: Live",
       color: "from-purple-500 to-indigo-600"
     },
     {
@@ -48,7 +48,7 @@ export default function Payment() {
         "SOL, XRP, ADA, AVAX",
         "Direct Wallet Connection"
       ],
-      status: "Live",
+      status: "TARGET: Live",
       color: "from-orange-500 to-amber-600"
     },
     {
@@ -64,7 +64,7 @@ export default function Payment() {
         "Automated Detection",
         "Arbitrum One Integration"
       ],
-      status: "Production Ready",
+      status: "TARGET: Production-ready",
       color: "from-blue-500 to-cyan-600"
     },
     {
@@ -80,7 +80,7 @@ export default function Payment() {
         "Stripe Reconciliation",
         "Enterprise Banking"
       ],
-      status: "Production Ready",
+      status: "TARGET: Production-ready",
       color: "from-emerald-500 to-green-600"
     }
   ];
@@ -117,11 +117,11 @@ export default function Payment() {
             </h1>
           </div>
           <p className="text-xl text-blue-200 mb-2">
-            Multiple ways to participate in the NoblePort ecosystem
+            Internal reference view of planned payment integrations
           </p>
           <Badge className="bg-purple-700/60 text-white border border-purple-400/40 px-4 py-2">
             <Shield className="w-4 h-4 mr-2" />
-            Powered by NoblePort.eth on Arbitrum One
+            Reference configuration: NoblePort.eth on Arbitrum One
           </Badge>
         </motion.div>
 
@@ -160,12 +160,12 @@ export default function Payment() {
                     </div>
                     <Badge 
                       className={`${
-                        method.status === 'Live' 
+                        method.status.includes('Live')
                           ? 'bg-green-500/80 text-white' 
                           : 'bg-blue-500/80 text-white'
                       }`}
                     >
-                      {method.status === 'Live' ? (
+                      {method.status.includes('Live') ? (
                         <CheckCircle className="w-3 h-3 mr-1" />
                       ) : (
                         <Zap className="w-3 h-3 mr-1" />
@@ -270,7 +270,7 @@ export default function Payment() {
                   <div>
                     <h4 className="font-semibold text-white mb-1">Primary Blockchain</h4>
                     <p className="text-sm text-blue-200 mb-2">
-                      Arbitrum One (Chain ID: 42161) - Low fees, high throughput, Ethereum compatibility
+                      Arbitrum One (Chain ID: 42161) — target primary network for planned integrations
                     </p>
                     <code className="text-xs text-yellow-300 bg-purple-900/40 px-2 py-1 rounded">
                       https://arb1.arbitrum.io/rpc
@@ -300,31 +300,35 @@ export default function Payment() {
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="text-center p-4 rounded-xl bg-white/5 border border-white/10">
                   <div className="text-3xl font-bold text-yellow-300 mb-2">$1.00</div>
-                  <div className="text-sm text-blue-200">ICO Price</div>
+                  <div className="text-sm text-blue-200">SIMULATED — reference price</div>
                 </div>
                 <div className="text-center p-4 rounded-xl bg-white/5 border border-white/10">
                   <div className="text-3xl font-bold text-green-300 mb-2">$7.58</div>
-                  <div className="text-sm text-blue-200">Target Price</div>
+                  <div className="text-sm text-blue-200">TARGET — illustrative only</div>
                 </div>
                 <div className="text-center p-4 rounded-xl bg-white/5 border border-white/10">
                   <div className="text-3xl font-bold text-purple-300 mb-2">658%</div>
-                  <div className="text-sm text-blue-200">ROI Potential</div>
+                  <div className="text-sm text-blue-200">SIMULATED — not a forecast of returns</div>
                 </div>
               </div>
+              <p className="mt-4 text-xs text-blue-300 text-center">
+                All figures above are SIMULATED or TARGET planning values, not real market data.
+                Nothing here is an offer, solicitation, or price quotation.
+              </p>
               
               <div className="mt-6 p-4 rounded-xl bg-purple-900/40 border border-purple-400/30">
                 <div className="text-sm text-blue-100">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="font-semibold text-white">Contract Address:</span>
+                    <span className="font-semibold text-white">Contract Address (TARGET):</span>
                     <code className="text-yellow-300 text-xs">0x3778E67655Ec26D6bC8294C6F7a1e754AFD2C91C</code>
                   </div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="font-semibold text-white">Total Supply:</span>
+                    <span className="font-semibold text-white">Total Supply (TARGET):</span>
                     <span className="text-yellow-300">100,000,000 NBPT</span>
                   </div>
                   <div className="flex items-center justify-between">
-                    <span className="font-semibold text-white">Standard:</span>
-                    <span className="text-purple-300">ERC-1400 Security Token</span>
+                    <span className="font-semibold text-white">Token Standard (target):</span>
+                    <span className="text-purple-300">ERC-1400</span>
                   </div>
                 </div>
               </div>

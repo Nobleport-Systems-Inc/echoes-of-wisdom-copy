@@ -1,6 +1,7 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { createPageUrl } from "@/utils";
+import { base44 } from "@/api/base44Client";
 import { BookOpen, Plus, Home, Heart, Coins } from "lucide-react";
 import {
   Sidebar,
@@ -41,6 +42,13 @@ const navigationItems = [
 
 export default function Layout({ children, currentPageName }) {
   const location = useLocation();
+  const [totalSayings, setTotalSayings] = useState(null);
+  const [favorites, setFavorites] = useState(null);
+
+  useEffect(() => {
+    base44.entities.Saying.count().then(setTotalSayings).catch(() => setTotalSayings(null));
+    base44.entities.Saying.count({ is_favorite: true }).then(setFavorites).catch(() => setFavorites(null));
+  }, []);
 
   return (
     <div 
@@ -66,6 +74,10 @@ export default function Layout({ children, currentPageName }) {
         }
       `}</style>
       
+      <div className="sticky top-0 z-[60] w-full bg-amber-400 text-black text-center text-xs sm:text-sm font-bold tracking-wide py-2 px-4 border-b border-amber-600">
+        Internal use only. Not an offering and not a status page.
+      </div>
+
       <SidebarProvider>
         <div className="flex w-full relative z-10">
           <Sidebar className="border-r border-purple-400/40 bg-purple-950/95 backdrop-blur-xl">
@@ -125,17 +137,17 @@ export default function Layout({ children, currentPageName }) {
                     <div className="flex items-center gap-3 text-sm">
                       <BookOpen className="w-4 h-4 text-purple-300" />
                       <span className="text-white font-medium">Total Sayings</span>
-                      <span className="ml-auto font-bold text-yellow-300">0</span>
+                      <span className="ml-auto font-bold text-yellow-300">{totalSayings ?? "—"}</span>
                     </div>
                     <div className="flex items-center gap-3 text-sm">
                       <Heart className="w-4 h-4 text-purple-300" />
                       <span className="text-white font-medium">Favorites</span>
-                      <span className="ml-auto font-bold text-yellow-300">0</span>
+                      <span className="ml-auto font-bold text-yellow-300">{favorites ?? "—"}</span>
                     </div>
                     <div className="flex items-center gap-3 text-sm">
                       <Coins className="w-4 h-4 text-purple-300" />
                       <span className="text-white font-medium">NBPT Launch</span>
-                      <span className="ml-auto font-bold text-amber-300">Ready</span>
+                      <span className="ml-auto font-bold text-amber-300">TARGET</span>
                     </div>
                   </div>
                 </SidebarGroupContent>
