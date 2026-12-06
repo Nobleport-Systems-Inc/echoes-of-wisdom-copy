@@ -64,8 +64,8 @@ export default function AddSaying() {
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
           >
-            <h1 className="text-3xl font-bold text-sage-800">Add New Saying</h1>
-            <p className="text-sage-600 mt-1">
+            <h1 className="text-3xl font-bold text-white">Add New Saying</h1>
+            <p className="text-blue-200 mt-1">
               Share a piece of wisdom from bygone days
             </p>
           </motion.div>

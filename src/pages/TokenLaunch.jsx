@@ -105,11 +105,11 @@ export default function TokenLaunch() {
           animate={{ opacity: 1, y: 0 }}
         >
           <div>
-            <h1 className="text-4xl font-bold text-sage-800 mb-2 flex items-center gap-3">
-              <Coins className="w-10 h-10 text-amber-600" />
+            <h1 className="text-4xl font-bold text-white mb-2 flex items-center gap-3">
+              <Coins className="w-10 h-10 text-amber-400" />
               NBPT Token Launch
             </h1>
-            <p className="text-sage-600 text-lg">
+            <p className="text-blue-200 text-lg">
               Deployment checklist for Nobleport Token on DEX
             </p>
           </div>

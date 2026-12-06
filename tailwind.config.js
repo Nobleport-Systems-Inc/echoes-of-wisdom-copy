@@ -10,6 +10,18 @@ module.exports = {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+  			sage: {
+  				50: '#f4f7f4',
+  				100: '#e6ede7',
+  				200: '#cbd9cd',
+  				300: '#a8bfab',
+  				400: '#7e9d82',
+  				500: '#5d7d62',
+  				600: '#48644d',
+  				700: '#3a5040',
+  				800: '#314336',
+  				900: '#29382d'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
